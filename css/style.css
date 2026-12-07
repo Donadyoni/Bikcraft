@@ -48,4 +48,5 @@
 /*Orçamento*/
 @import url(./orcamento/orcamento.css);
 
-
+/*Animação plugin*/
+@import url(./utilidades/animacao.css);

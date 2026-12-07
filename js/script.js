@@ -58,3 +58,11 @@ function evetosGaleria (img) {
     img.addEventListener('click', trocarImagem);
 }
 galeria.forEach(evetosGaleria)
+//
+//
+//
+//Animação
+//
+if (window.SimpleAnime) {
+    new SimpleAnime();
+}
